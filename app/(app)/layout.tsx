@@ -2,7 +2,7 @@ import { Roboto_Mono } from "next/font/google";
 import { Header } from "@/shared/ui/header";
 import { Footer } from "@/shared/ui/footer";
 import type { Metadata } from "next";
-import "../../globals.css";
+import "../globals.css";
 
 const robotoFont = Roboto_Mono({
   weight: "400",

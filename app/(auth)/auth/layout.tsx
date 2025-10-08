@@ -2,6 +2,7 @@ import { Header } from "@/shared/ui/header";
 import type { Metadata } from "next";
 import "../../globals.css";
 import { FlickeringGrid } from "@/shared/components/ui/flickering-grid";
+import { AuthLogo } from "@/shared/ui/auth-logo";
 
 export const metadata: Metadata = {
   title: "Авторизация",
@@ -26,6 +27,7 @@ export default function AuthLayout({
             maxOpacity={0.5}
             flickerChance={0.03}
           />
+          <AuthLogo />
         </main>
       </body>
     </html>

@@ -6,8 +6,15 @@ import { Facebook, Instagram, Linkedin, Twitter } from "lucide-react";
 import Link from "next/link";
 
 const Footer = () => {
+  const handleEmailSenderSubmit = (event: React.FormEvent) => {
+    event.preventDefault();
+    console.log(event);
+    if (Array.isArray(event.target) && event.target.length > 1) {
+      console.log(event.target[0].value);
+    }
+  };
   return (
-    <footer className="relative bg-gradient-to-b from-background to-primary/10 pt-20">
+    <footer className="relative bg-gradient-to-b from-background to-primary/10 pt-20 w-full flex justify-around">
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute bottom-0 h-[500px] w-[1800px] animate-wave">
           <svg
@@ -29,93 +36,35 @@ const Footer = () => {
         </div>
       </div>
       <div className="container relative z-10 mx-auto px-4 md:px-6">
-        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
-          <div>
-            <h2 className="mb-4 text-2xl font-bold">Stay Connected</h2>
-            <form className="space-y-2">
+        <div className="grid gap-16 md:grid-cols-2 lg:grid-cols-4">
+          <div className="lg:col-span-1">
+            <h2 className="mb-4 text-2xl font-bold">Подписаться на новости</h2>
+            <form className="space-y-2" onSubmit={handleEmailSenderSubmit}>
               <div className="space-y-1">
                 <Label htmlFor="email">Email</Label>
                 <Input
                   id="email"
-                  placeholder="Enter your email"
+                  placeholder="Введите свой email"
                   type="email"
                   className="backdrop-blur-sm"
                 />
               </div>
               <Button type="submit" className="w-full">
-                Subscribe
+                Подписаться
               </Button>
             </form>
           </div>
-          <div>
-            <h3 className="mb-4 text-lg font-semibold">Quick Links</h3>
-            <nav className="space-y-2 text-sm">
-              <Link
-                href="#"
-                className="block transition-colors hover:text-primary"
-              >
-                Home
-              </Link>
-              <Link
-                href="#"
-                className="block transition-colors hover:text-primary"
-              >
-                About Us
-              </Link>
-              <Link
-                href="#"
-                className="block transition-colors hover:text-primary"
-              >
-                Services
-              </Link>
-              <Link
-                href="#"
-                className="block transition-colors hover:text-primary"
-              >
-                Products
-              </Link>
-              <Link
-                href="#"
-                className="block transition-colors hover:text-primary"
-              >
-                Contact
-              </Link>
-            </nav>
-          </div>
-          <div>
-            <h3 className="mb-4 text-lg font-semibold">Contact Us</h3>
+          <div className="lg:col-span-3 lg:flex lg:flex-col lg:items-center">
+            <h3 className="mb-4 text-lg font-semibold">Наши контакты</h3>
             <address className="space-y-2 text-sm not-italic">
-              <p>123 Innovation Street</p>
-              <p>Tech City, TC 12345</p>
-              <p>Phone: (123) 456-7890</p>
+              <p>Ульяновск, УлГТУ</p>
               <p>Email: hello@example.com</p>
             </address>
-          </div>
-          <div>
-            <h3 className="mb-4 text-lg font-semibold">Follow Us</h3>
-            <div className="flex space-x-4">
-              <Button variant="ghost" size="icon" className="rounded-full">
-                <Facebook className="h-4 w-4" />
-                <span className="sr-only">Facebook</span>
-              </Button>
-              <Button variant="ghost" size="icon" className="rounded-full">
-                <Twitter className="h-4 w-4" />
-                <span className="sr-only">Twitter</span>
-              </Button>
-              <Button variant="ghost" size="icon" className="rounded-full">
-                <Instagram className="h-4 w-4" />
-                <span className="sr-only">Instagram</span>
-              </Button>
-              <Button variant="ghost" size="icon" className="rounded-full">
-                <Linkedin className="h-4 w-4" />
-                <span className="sr-only">LinkedIn</span>
-              </Button>
-            </div>
           </div>
         </div>
         <div className="mt-12 border-t pt-8 text-center">
           <p className="text-sm text-muted-foreground">
-            © 2024 Your Company. All rights reserved.
+            © 2025 Команда undefined. All rights reserved.
           </p>
         </div>
       </div>

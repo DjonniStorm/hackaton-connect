@@ -9,7 +9,6 @@ import {
   TabsList,
   TabsTrigger,
 } from "@/shared/components/ui/tabs";
-import Link from "next/link";
 import { useState } from "react";
 
 const AuthPage = () => {
@@ -17,7 +16,7 @@ const AuthPage = () => {
   return (
     <Tabs
       defaultValue="login"
-      className="w-[400px] z-10 bg-gray-50 dark:bg-gray-900 p-10 shadow-2xl rounded-2xl"
+      className="w-[400px] z-10 bg-gray-50 dark:bg-gray-900 p-10 shadow-2xl rounded-2xl relative"
       onValueChange={setActiveTab}
       value={activeTab}
     >
