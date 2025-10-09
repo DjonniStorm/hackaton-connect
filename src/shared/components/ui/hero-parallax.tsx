@@ -106,9 +106,10 @@ export const Header = () => {
       <h1 className="text-2xl md:text-7xl font-bold dark:text-white">
         The Ultimate <br /> development studio
       </h1>
+      <Cover>The Ultimate</Cover>
       <p className="max-w-2xl text-base md:text-xl mt-8 dark:text-neutral-200">
-        Аналитика <Cover>для всех</Cover> : отслеживайте клики, переходы и
-        эффективность ссылок с разных платформ в одном месте
+        Аналитика для всех : отслеживайте клики, переходы и эффективность ссылок
+        с разных платформ в одном месте
       </p>
     </div>
   );

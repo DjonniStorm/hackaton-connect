@@ -2,7 +2,7 @@ import { OrbitingCircles } from "@/shared/components/ui/orbiting-circles";
 
 const ProblemSection = () => {
   return (
-    <section className="p-10">
+    <section className="p-10 min-h-[800px]">
       <h2 className="text-center font-bold text-5xl">
         Сложно мониторить каждую платформу?
       </h2>

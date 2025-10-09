@@ -12,34 +12,9 @@ const products = [
     thumbnail: "/images/arcade-robot.png",
   },
   {
-    title: "Armor",
-    link: "/",
-    thumbnail: "/images/armor.png",
-  },
-  {
-    title: "Joy Stick",
-    link: "/",
-    thumbnail: "/images/joy-stick.png",
-  },
-  {
     title: "Large Robot",
     link: "/",
     thumbnail: "/images/large-robot.png",
-  },
-  {
-    title: "Logo",
-    link: "/",
-    thumbnail: "/images/logo.png",
-  },
-  {
-    title: "Main With Text",
-    link: "/",
-    thumbnail: "/images/main-with-text.png",
-  },
-  {
-    title: "Main",
-    link: "/",
-    thumbnail: "/images/main.png",
   },
   {
     title: "Master Robot",
@@ -70,6 +45,81 @@ const products = [
     title: "Witcher",
     link: "/",
     thumbnail: "/images/witcher.png",
+  },
+  {
+    title: "Cover1",
+    link: "/",
+    thumbnail: "/images/cover1.png",
+  },
+  {
+    title: "Cover2",
+    link: "/",
+    thumbnail: "/images/cover2.png",
+  },
+  {
+    title: "Cover3",
+    link: "/",
+    thumbnail: "/images/cover3.png",
+  },
+  {
+    title: "Cover4",
+    link: "/",
+    thumbnail: "/images/cover4.png",
+  },
+  {
+    title: "Cover5",
+    link: "/",
+    thumbnail: "/images/cover5.png",
+  },
+  {
+    title: "Cover6",
+    link: "/",
+    thumbnail: "/images/cover6.png",
+  },
+  {
+    title: "Cover7",
+    link: "/",
+    thumbnail: "/images/cover7.png",
+  },
+  {
+    title: "Cover8",
+    link: "/",
+    thumbnail: "/images/cover8.png",
+  },
+  {
+    title: "Cover9",
+    link: "/",
+    thumbnail: "/images/cover9.png",
+  },
+  {
+    title: "Cover10",
+    link: "/",
+    thumbnail: "/images/cover10.png",
+  },
+  {
+    title: "Cover11",
+    link: "/",
+    thumbnail: "/images/cover11.png",
+  },
+  {
+    title: "Cover12",
+    link: "/",
+    thumbnail: "/images/cover12.png",
+  },
+  {
+    title: "Cover13",
+    link: "/",
+    thumbnail: "/images/cover13.png",
+  },
+  {
+    title: "Cover14",
+    link: "/",
+    thumbnail: "/images/cover14.png",
+  },
+  {
+    title: "Cover15",
+    link: "/",
+    thumbnail: "/images/cover15.png",
   },
 ];
 
