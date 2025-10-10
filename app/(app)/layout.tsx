@@ -38,7 +38,7 @@ export default function RootLayout({
   return (
     <html lang="ru">
       <body
-        className={`antialiased ${robotoFont.className} min-h-screen flex flex-col`}
+        className={`antialiased ${robotoFont.className} min-h-screen flex flex-col overflow-scroll`}
       >
         <AppProviders>
           <Header.App />
