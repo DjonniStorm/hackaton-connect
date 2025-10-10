@@ -1,4 +1,8 @@
-import { CardContainer, CardBody, CardItem } from "@/components/ui/3d-card";
+import {
+  CardContainer,
+  CardBody,
+  CardItem,
+} from "@/shared/components/ui/3d-card";
 import Image from "next/image";
 
 const features = [

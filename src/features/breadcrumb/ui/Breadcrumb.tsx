@@ -9,21 +9,27 @@ import {
   BreadcrumbPage,
 } from "@/shared/components/ui/breadcrumb";
 import { ROUTES } from "@/shared/config";
+import { QUERY_PARAMS } from "@/shared/config/query";
+import { useQueryState } from "nuqs";
 
 const Breadcrumb = () => {
+  const [selectedName] = useQueryState(QUERY_PARAMS.selected.name);
+
   return (
     <Crumb>
       <BreadcrumbList>
         <BreadcrumbItem>
           <BreadcrumbLink href={ROUTES.dashboard}>Dashboard</BreadcrumbLink>
         </BreadcrumbItem>
+
         <BreadcrumbSeparator />
+
         <BreadcrumbItem>
-          <BreadcrumbLink href="/components">Components</BreadcrumbLink>
-        </BreadcrumbItem>
-        <BreadcrumbSeparator />
-        <BreadcrumbItem>
-          <BreadcrumbPage>Breadcrumb</BreadcrumbPage>
+          {selectedName ? (
+            <BreadcrumbPage>{selectedName}</BreadcrumbPage>
+          ) : (
+            <BreadcrumbPage>Overview</BreadcrumbPage>
+          )}
         </BreadcrumbItem>
       </BreadcrumbList>
     </Crumb>

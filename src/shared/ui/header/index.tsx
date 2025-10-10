@@ -6,6 +6,7 @@ import {
   NavigationMenuList,
   NavigationMenuTrigger,
 } from "@/shared/components/ui/navigation-menu";
+import { ROUTES } from "@/shared/config";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -31,8 +32,9 @@ const Header = Object.assign(BaseHeader, {
             <NavigationMenuItem>
               <NavigationMenuTrigger>Item One</NavigationMenuTrigger>
               <NavigationMenuContent>
-                <Link href={"/auth"}>Link</Link>
-                {/* <NavigationMenuLink>Link</NavigationMenuLink> */}
+                <Link href={ROUTES.auth}>Вход</Link>
+                <Link href={ROUTES.dashboard}>Дашборд</Link>
+                <Link href={ROUTES.profile}>Профиль</Link>
               </NavigationMenuContent>
             </NavigationMenuItem>
           </NavigationMenuList>

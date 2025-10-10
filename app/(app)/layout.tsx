@@ -3,6 +3,8 @@ import { Header } from "@/shared/ui/header";
 import { Footer } from "@/shared/ui/footer";
 import type { Metadata } from "next";
 import "../globals.css";
+import { AppProviders } from "@/app/providers";
+import { Toaster } from "@/shared/components/ui/sonner";
 
 const robotoFont = Roboto_Mono({
   weight: "400",
@@ -21,10 +23,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ru">
-      <body className={`antialiased ${robotoFont.className}`}>
-        <Header.App />
-        <main>{children}</main>
-        <Footer />
+      <body
+        className={`antialiased ${robotoFont.className} min-h-screen flex flex-col`}
+      >
+        <AppProviders>
+          <Header.App />
+          <main className="flex-1">{children}</main>
+          <Footer />
+        </AppProviders>
+        <Toaster />
       </body>
     </html>
   );
