@@ -4,7 +4,7 @@ import { Suspense } from "react";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "dashboard",
+  title: "дашборд",
 };
 
 export default function Dashboard() {
