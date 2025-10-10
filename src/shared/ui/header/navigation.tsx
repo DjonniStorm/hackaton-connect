@@ -10,9 +10,9 @@ import {
   NavigationMenuList,
   NavigationMenuTrigger,
   navigationMenuTriggerStyle,
-} from "@/components/ui/navigation-menu";
+} from "@/shared/components/ui/navigation-menu";
 
-export default function AppNavigation() {
+const AppNavigation = () => {
   return (
     <NavigationMenu>
       <NavigationMenuList>
@@ -54,7 +54,7 @@ export default function AppNavigation() {
             <div className="flex flex-col md:flex-row gap-4 p-4">
               <div className="w-32 h-32 relative">
                 <Image
-                  src="/images/super-girl.png"
+                  src="/images/cover1.png"
                   alt="Дашборд"
                   fill
                   className="object-cover rounded-lg"
@@ -83,7 +83,7 @@ export default function AppNavigation() {
             <div className="flex flex-col md:flex-row gap-4 p-4">
               <div className="w-32 h-32 relative">
                 <Image
-                  src="/images/super-girl.png"
+                  src="/images/cover11.png"
                   alt="Профиль"
                   fill
                   className="object-cover rounded-lg"
@@ -105,4 +105,8 @@ export default function AppNavigation() {
       </NavigationMenuList>
     </NavigationMenu>
   );
-}
+};
+
+AppNavigation.displayName = "AppNavigation";
+
+export { AppNavigation };
