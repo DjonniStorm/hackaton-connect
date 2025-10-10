@@ -14,6 +14,20 @@ const robotoFont = Roboto_Mono({
 export const metadata: Metadata = {
   title: "undefined",
   description: "Приложение просмотра аналитики по игровым площадкам",
+  openGraph: {
+    title: "undefined",
+    description: "Приложение просмотра аналитики по игровым площадкам",
+    type: "website",
+    url: "https://hackaton-connect.vercel.app",
+    images: [
+      {
+        url: "/images/super-girl.png", // путь к картинке
+        width: 1200,
+        height: 630,
+        alt: "альтушка.png",
+      },
+    ],
+  },
 };
 
 export default function RootLayout({

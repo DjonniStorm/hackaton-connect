@@ -41,9 +41,9 @@ const reviews = [
     img: "https://avatar.vercel.sh/jill",
   },
   {
-    name: "John",
-    username: "@john",
-    body: "I'm at a loss for words. This is amazing. I love it.",
+    name: "Рамиль",
+    username: "@Dollbasstill",
+    body: "Там была бесплатная подписка, поэтому мне понравилось",
     img: "https://avatar.vercel.sh/john",
   },
   {
